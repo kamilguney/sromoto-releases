@@ -1,0 +1,2 @@
+d16b0912282d6223aa3aef93801e82bc22b7237319b9212ff9f2f2d2d264c717  Sromoto-6.2.6-windows.zip
+0ba3cdac9c22159c6af2bbf0f1bc72dc7c4bc550f6e0d9ae67c412d5506949f4  SromotoSetup.exe
